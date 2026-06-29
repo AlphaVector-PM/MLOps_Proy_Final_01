@@ -1,0 +1,5 @@
+# Requerimientos de Unidad 1 
+numpy 
+pandas 
+matplotlib 
+jupyter 
