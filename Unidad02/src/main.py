@@ -11,12 +11,12 @@ from data_loader import cargar_datos
 from preprocessing import (limpiar_na_strings, winsorizar_columnas,
                             imputar_nulos, dividir_y_balancear)
 from features import (crear_score_retrasos, crear_categorias_edad,
-                        crear_categorias_dependientes,
+                        #crear_categorias_dependientes,
                         estandarizar_variables, seleccionar_features)
 from train import comparar_modelos, analizar_errores
 
 RUTA_DATOS = 'data/df.csv'
-TARGET = 'Default'
+TARGET = 'Ataque_cardiaco'
 ID_COL = 'ID'
 K_FEATURES = 15
 TECNICA_BALANCEO = 'smote'

@@ -38,14 +38,14 @@ def crear_categorias_edad(df: pd.DataFrame) -> pd.DataFrame:
     logger.info('Edad_cat: %s', df['Edad_cat'].value_counts().to_dict())
     return df
 
-def crear_categorias_dependientes(df: pd.DataFrame) -> pd.DataFrame:
-    """Agrupa Nro_dependiente en 4 rangos y crea dummies (Parte 2.4.2)."""
-    df = df.copy()
-    df['Deps_cat'] = pd.cut(df['Nro_dependiente'],
-        bins=[-1, 0, 2, 4, 10], labels=['0', '1-2', '3-4', '5+'],
-        include_lowest=True)
-    df = pd.concat([df, pd.get_dummies(df['Deps_cat'], prefix='Deps')], axis=1)
-    return df
+#def crear_categorias_dependientes(df: pd.DataFrame) -> pd.DataFrame:
+#    """Agrupa Nro_dependiente en 4 rangos y crea dummies (Parte 2.4.2)."""
+#    df = df.copy()
+#    df['Deps_cat'] = pd.cut(df['Nro_dependiente'],  #Nro_dependientes cambio por
+#        bins=[-1, 0, 2, 4, 10], labels=['0', '1-2', '3-4', '5+'],
+#        include_lowest=True)
+#    df = pd.concat([df, pd.get_dummies(df['Deps_cat'], prefix='Deps')], axis=1)
+#    return df
 
 def estandarizar_variables(df: pd.DataFrame, columnas=None) -> pd.DataFrame:
     """Estandariza con StandardScaler (Parte 2.5 del notebook)."""

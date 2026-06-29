@@ -36,11 +36,11 @@ def imputar_nulos(df, estrategias=None):
     """Imputa valores nulos según estrategia por columna (Parte 2.3 del notebook)."""
     df = df.copy()
     defaults = {
-        'Mto_ingreso_mensual': 'median', 'Nro_dependiente': 'mode',
-        'Prct_deuda_vs_ingresos': 'median', 'Prct_uso_tc': 'median',
-        'Edad': 'median', 'Nro_prestao_retrasados': 'median',
-        'Nro_prod_financieros_deuda': 'median', 'Nro_retraso_60dias': 'median',
-        'Nro_creditos_hipotecarios': 'median', 'Nro_retraso_ultm3anios': 'median',
+        'Edad', 'Flag_hipertension',	#'Genero', 
+        'Flag_problem_cardiaco',		#'Estados_civil', 'Tipo_trabajo',
+        'Promedio_nivel_glucosa',		#'Zona_residencia', 
+        'IMC', #'Flag_fumador',
+        'Default',
     }
     for col, strategy in (estrategias or defaults).items():
         if col in df.columns and df[col].isnull().sum() > 0:

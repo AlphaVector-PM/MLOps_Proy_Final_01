@@ -1,4 +1,4 @@
-ID;Genero;Edad;Flag_hipertension;Flag_problem_cardiaco;Estados_civil;Tipo_trabajo;Zona_residencia;Promedio_nivel_glucosa;IMC;Flag_fumador;Ataque_cardiaco
+ID;Genero;Edad;Flag_hipertension;Flag_problem_cardiaco;Estados_civil;Tipo_trabajo;Zona_residencia;Promedio_nivel_glucosa;IMC;Flag_fumador;Default
 30669;Hombre;3;0;0;No;cuidar_ninos;Rural;95.12;18;;0
 30468;Hombre;58;1;0;Si;Empresa_privada;Urbano;87.96;39.2;Nunca_fuma;0
 16523;Mujer;8;0;0;No;Empresa_privada;Urbano;110.89;17.6;;0

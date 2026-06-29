@@ -1,0 +1,43 @@
+19:50:12 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+19:50:12 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:01:28 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:01:28 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:01:28 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:06:35 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:06:35 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:06:35 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:09:01 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:09:01 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:09:01 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:13:37 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:13:37 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:13:37 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:16:45 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:16:45 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:16:45 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:20:32 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:20:32 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:20:32 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:21:22 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:21:22 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:21:22 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:28:07 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:28:07 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:28:07 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:28:07 | data_loader          | INFO | Distribucion Default: {0: 42617, 1: 783}
+20:28:07 | features             | INFO | Score_retrasos: min=0.0 max=0.0
+20:28:07 | features             | INFO | Edad_cat: {'<25': 11546, '>65': 7630, '45-55': 6836, '55-65': 6083, '35-45': 5945, '25-35': 5360}
+20:30:22 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:30:22 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:30:22 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:30:22 | data_loader          | INFO | Distribucion Default: {0: 42617, 1: 783}
+20:30:22 | features             | INFO | Score_retrasos: min=0.0 max=0.0
+20:30:22 | features             | INFO | Edad_cat: {'<25': 11546, '>65': 7630, '45-55': 6836, '55-65': 6083, '35-45': 5945, '25-35': 5360}
+20:37:28 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:37:28 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:37:28 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:37:28 | data_loader          | INFO | Distribucion Default: {0: 42617, 1: 783}
+20:39:46 | __main__             | INFO | === INICIO PIPELINE RIESGO CREDITICIO BANCO WIESSE ===
+20:39:46 | data_loader          | INFO | Cargando datos desde data/df.csv
+20:39:46 | data_loader          | INFO | Dataset cargado: 43400 filas x 12 columnas
+20:39:46 | data_loader          | INFO | Distribucion Default: {0: 42617, 1: 783}

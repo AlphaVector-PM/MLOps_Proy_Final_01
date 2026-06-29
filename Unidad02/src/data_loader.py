@@ -8,16 +8,16 @@ from pathlib import Path
 logger = logging.getLogger(__name__)
 
 COLUMNAS_REQUERIDAS = {
-    'Default', 'Prct_uso_tc', 'Prct_deuda_vs_ingresos',
-    'Mto_ingreso_mensual', 'Nro_dependiente', 'Edad',
-    'Nro_prestao_retrasados', 'Nro_retraso_60dias',
-    'Nro_prod_financieros_deuda', 'Nro_creditos_hipotecarios',
-    'Nro_retraso_ultm3anios',
+    'Edad', 'Flag_hipertension',	#'Genero', 
+    'Flag_problem_cardiaco',		#'Estados_civil', 'Tipo_trabajo',
+    'Promedio_nivel_glucosa',		#'Zona_residencia', 
+    'IMC', #'Flag_fumador',
+    'Default',      #Ataque_cardiaco cambio por  Default
 }
 
 def cargar_datos(ruta: str) -> pd.DataFrame:
     """
-    Carga el CSV de endeudamiento crediticio del Banco Wiesse.
+    Carga el CSV de Problema Caridaco
 
     Args:
         ruta: Ruta al archivo CSV (sep=';', decimal='.').
