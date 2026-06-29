@@ -1,0 +1,10 @@
+# Requerimientos Unidad 02
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+scipy
+pytest
+jupyter 
