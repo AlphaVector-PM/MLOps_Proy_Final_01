@@ -6,6 +6,11 @@ ahora ejecutable con: python src/main.py
 import logging
 import sys
 import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+import random               # Libreria para valores aleatorios
+import missingno as msno    # Detección de valores vacios. !pip install missingno
 
 from data_loader import cargar_datos
 from preprocessing import (limpiar_na_strings, winsorizar_columnas,
